@@ -7,5 +7,12 @@
     <atom:link href="https://revisionsahead.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Posts from revisions ahead.</description>
     <language>en</language>
+    <item>
+      <title>Hello, World</title>
+      <link>https://revisionsahead.com/posts/blogpost-1/</link><description>&lt;p&gt;This is my first blog entry. I want to test the Markdown notation scheme in this blog.&lt;/p&gt;
+</description><pubDate>Sat, 28 Nov 2026 18:29:00 +0100</pubDate>
+      <dc:creator>revisions ahead</dc:creator>
+      <guid>https://revisionsahead.com/posts/blogpost-1/</guid>
+    </item>
   </channel>
 </rss>
