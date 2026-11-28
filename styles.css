@@ -1,0 +1,54 @@
+@import "./fonts/atkinson-hyperlegible-next/index.css";
+@import "./fonts/atkinson-hyperlegible-next/wght-italic.css";
+
+:root {
+  color-scheme: dark;
+  background: #171717;
+  color: #eee;
+  font: 1rem/1.6 "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+}
+
+body {
+  max-width: 42rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+a {
+  color: #b8d5ff;
+}
+
+.post-timestamp {
+  display: inline-block;
+  margin-inline-start: 0.5rem;
+  color: #b5b5b5;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+
+.pagination a {
+  display: grid;
+  min-width: 2rem;
+  min-height: 2rem;
+  place-items: center;
+}
+
+.pagination [aria-current="page"] {
+  color: inherit;
+  font-weight: bold;
+  text-decoration: none;
+}
