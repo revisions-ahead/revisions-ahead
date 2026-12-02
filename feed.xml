@@ -8,18 +8,13 @@
     <description>Posts from revisions ahead.</description>
     <language>en</language>
     <item>
-      <title>RSS test</title>
-      <link>https://revisionsahead.com/posts/blogpost-2/</link><description>&lt;p&gt;This is my second blog entry. I want to test RSS functionality.&lt;/p&gt;
-</description><pubDate>Sun, 29 Nov 2026 13:03:00 +0100</pubDate>
+      <title>Intro</title>
+      <link>https://revisionsahead.com/posts/intro/</link><description>&lt;p&gt;The past four years felt rough. I did more texts than ever before; I created more than before. Now, it feels like I&#39;m in an ocean of data. I want to distance from social platforms that dump even more information on you than before.&lt;/p&gt;
+&lt;p&gt;So I created this space. I just want to write, create, and share. This is my boring blog. I want to ruminate here. I want to make mistakes here. I want to not care about it. So I&#39;m making an attempt to write short, clear entries on how my life is going. Otherwise, I will drown.&lt;/p&gt;
+&lt;p&gt;I should limit topics to hobbies, sports, and general ramblings of an old man.
+</description><pubDate>Wed, 02 Dec 2026 19:37:00 +0100</pubDate>
       <dc:creator>revisions ahead</dc:creator>
-      <guid>https://revisionsahead.com/posts/blogpost-2/</guid>
-    </item>
-    <item>
-      <title>Hello, World</title>
-      <link>https://revisionsahead.com/posts/blogpost-1/</link><description>&lt;p&gt;This is my first blog entry. I want to test the Markdown notation scheme in this blog.&lt;/p&gt;
-</description><pubDate>Sat, 28 Nov 2026 18:29:00 +0100</pubDate>
-      <dc:creator>revisions ahead</dc:creator>
-      <guid>https://revisionsahead.com/posts/blogpost-1/</guid>
+      <guid>https://revisionsahead.com/posts/intro/</guid>
     </item>
   </channel>
 </rss>
