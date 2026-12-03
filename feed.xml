@@ -1,18 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="https://revisionsahead.com/" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xml:base="https://revisionsahead.com/">
   <channel>
-    
     <title>revisions ahead</title>
     <link>https://revisionsahead.com/</link>
     <atom:link href="https://revisionsahead.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Posts from revisions ahead.</description>
     <language>en</language>
     <item>
-      <title>Intro</title>
-      <link>https://revisionsahead.com/posts/intro/</link><description>&lt;p&gt;The past four years felt rough. I did more texts than ever before; I created more than before. Now, it feels like I&#39;m in an ocean of data. I want to distance from social platforms that dump even more information on you than before.&lt;/p&gt;
-&lt;p&gt;So I created this space. I just want to write, create, and share. This is my boring blog. I want to ruminate here. I want to make mistakes here. I want to not care about it. So I&#39;m making an attempt to write short, clear entries on how my life is going. Otherwise, I will drown.&lt;/p&gt;
-&lt;p&gt;I should limit topics to hobbies, sports, and general ramblings of an old man.
-</description><pubDate>Wed, 02 Dec 2026 19:37:00 +0100</pubDate>
+      <title>intro</title>
+      <link>https://revisionsahead.com/posts/intro/</link>
+      <description>A short introduction to revisions ahead, a quieter place to write about hobbies, sports, and everyday life.</description>
+      <pubDate>Wed, 02 Dec 2026 19:37:00 +0100</pubDate>
       <dc:creator>revisions ahead</dc:creator>
       <guid>https://revisionsahead.com/posts/intro/</guid>
     </item>
